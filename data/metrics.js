@@ -2,6 +2,75 @@
    未披露 = 字段缺省;YoY/QoQ 不落库,由 js/calc.js 实时计算 */
 const METRICS = [
  {
+  "company": "mu",
+  "period": "2026Q4",
+  "metrics": {
+   "revenue": { "value": 63613, "unit": "USD_M", "src": "mu-2027q1-er" },
+   "gross_margin": { "value": 0.867, "src": "mu-2027q1-er" },
+   "net_income": { "value": 47211, "unit": "USD_M", "src": "mu-2027q1-er" }
+  }
+ },
+ {
+  "company": "avgo",
+  "period": "2026Q4",
+  "metrics": {
+   "revenue": { "value": 35442, "unit": "USD_M", "src": "avgo-2026q4-er" },
+   "gross_margin": { "value": 0.6764, "src": "avgo-2026q4-er" },
+   "net_income": { "value": 15719, "unit": "USD_M", "src": "avgo-2026q4-er" }
+  }
+ },
+ {
+  "company": "orcl",
+  "period": "2026Q4",
+  "metrics": {
+   "revenue": { "value": 22089, "unit": "USD_M", "src": "orcl-2027q2-er" },
+   "gross_margin": { "value": 0.579, "src": "orcl-2027q2-er" },
+   "net_income": { "value": 4958, "unit": "USD_M", "src": "orcl-2027q2-er" }
+  }
+ },
+ {
+  "company": "tsmc",
+  "period": "2026M10",
+  "metrics": {
+   "monthly_revenue": { "value": 586890, "unit": "TWD_M", "src": "tsmc-monthly-2026m10" }
+  }
+ },
+ {
+  "company": "quanta",
+  "period": "2026M10",
+  "metrics": {
+   "monthly_revenue": { "value": 353250, "unit": "TWD_M", "src": "mops-t21-115m10" }
+  }
+ },
+ {
+  "company": "wiwynn",
+  "period": "2026M10",
+  "metrics": {
+   "monthly_revenue": { "value": 165131, "unit": "TWD_M", "src": "mops-t21-115m10" }
+  }
+ },
+ {
+  "company": "tsmc",
+  "period": "2026M11",
+  "metrics": {
+   "monthly_revenue": { "value": 561907, "unit": "TWD_M", "src": "tsmc-monthly-2026m11" }
+  }
+ },
+ {
+  "company": "quanta",
+  "period": "2026M11",
+  "metrics": {
+   "monthly_revenue": { "value": 370240, "unit": "TWD_M", "src": "mops-t21-115m11" }
+  }
+ },
+ {
+  "company": "wiwynn",
+  "period": "2026M11",
+  "metrics": {
+   "monthly_revenue": { "value": 171570, "unit": "TWD_M", "src": "mops-t21-115m11" }
+  }
+ },
+ {
   "company": "sytech",
   "period": "2026Q3",
   "metrics": {
