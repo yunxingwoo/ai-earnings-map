@@ -62,6 +62,10 @@ LANE_DEFS.forEach((L,i)=>{
         <div class="rev num">${fmt(revOf(latest),c.currency)}</div>
         <div class="yoy num ${y==null?'':y<0?'down':accel?'up':'flat'}">YoY ${pct(y)} <span class="acc">${[accTxt, shortPeriod(latest.period)].filter(Boolean).join(' · ')}</span></div>`;
       b.onclick=()=>openDrawer(c,b);
+      /* 可访问性:键盘可达(Tab 聚焦,Enter/Space 打开抽屉) */
+      b.setAttribute('role','button'); b.setAttribute('tabindex','0');
+      b.setAttribute('aria-label',c.name+' · 查看详情');
+      b.onkeydown=(e)=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); openDrawer(c,b); } };
     }
     box.appendChild(b);
   });
